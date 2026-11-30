@@ -21,7 +21,7 @@ Furniture contributes **32% of total sales ($741.7K)** but only **6% of total pr
 ### 🔎 Why it happened (drill-down)
 1. **Every year, not a one-off:** Furniture margin never went above 3.5% (3.5%, 1.8%, 3.5%, 1.4% from 2014 to 2017).
 2. **Tables and Bookcases are the cause:** Tables (-$17.7K, -8.6% margin) and Bookcases (-$3.5K, -3.0%) lose money, while Chairs (+$26.6K) and Furnishings (+$13.1K) are profitable. Together, Tables and Bookcases lose $21.2K, wiping out more than half of the profit from Chairs and Furnishings.
-3. **Widespread, not one pocket:** 15 of 40 states lose money on these two sub-categories (Pennsylvania, Illinois, Texas, New York and Ohio account for about 57% of that loss), and 75 of 106 products are loss-making (the worst 5 account for 39% of the net loss).
+3. **Widespread, not one pocket:** 15 of 40 states lose money on these two sub-categories and 75 of 106 products are loss-making.
 4. **Sales alone hides it:** Tables are the 4th largest sub-category by sales (9%), so a sales-only view keeps pushing a loss-making product.
 
 ### ✅ Recommendations
