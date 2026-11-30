@@ -11,6 +11,25 @@ The goal was to turn raw retail sales data into an interactive dashboard that an
 **Dataset:** 9,000+ sales records covering January 2014 to December 2017, with fields such as order date, customer name, state, category, sub-category, product name, sales, quantity and profit.
 
 ---
+---
+
+## 🔍 Business Problem Investigated
+
+### ⚠️ Problem
+Furniture contributes **32% of total sales ($741.7K)** but only **6% of total profit ($18.5K)**, a margin of 2.5% compared with about 17% in Office Supplies and Technology. Furniture profit did not grow with the business: it fell **45%** from $5.5K in 2014 to $3.0K in 2017, while its sales grew 37% and total profit grew 88.6%.
+
+### 🔎 Why it happened (drill-down)
+1. **Every year, not a one-off:** Furniture margin never went above 3.5% (3.5%, 1.8%, 3.5%, 1.4% from 2014 to 2017).
+2. **Tables and Bookcases are the cause:** Tables (-$17.7K, -8.6% margin) and Bookcases (-$3.5K, -3.0%) lose money, while Chairs (+$26.6K) and Furnishings (+$13.1K) are profitable. Together, Tables and Bookcases lose $21.2K, wiping out more than half of the profit from Chairs and Furnishings.
+3. **Widespread, not one pocket:** 15 of 40 states lose money on these two sub-categories (Pennsylvania, Illinois, Texas, New York and Ohio account for about 57% of that loss), and 75 of 106 products are loss-making (the worst 5 account for 39% of the net loss).
+4. **Sales alone hides it:** Tables are the 4th largest sub-category by sales (9%), so a sales-only view keeps pushing a loss-making product.
+
+### ✅ Recommendations
+1. Fix pricing and discounts on Tables and Bookcases and set a minimum margin rule. Even reaching breakeven would add $21.2K profit (+7.4%) and lift total margin from 12.5% to 13.4%.
+2. Shift Furniture growth to Chairs and Furnishings, the profitable parts, instead of pushing Tables and Bookcases because they sell well.
+
+### ⚠️ Limitation
+The dataset has no Discount or Cost columns, so the exact reason for the loss (discounting, supplier cost or shipping) cannot be proven from this data.
 
 ## 🤔 Business Questions
 
